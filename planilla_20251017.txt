@@ -1,0 +1,7 @@
+PLANILLA DE PAGO - Los Goriones Amarillos S.A.
+Fecha: 2025-10-17
+
+DPI             Nombre                    Cargo           Bruto        Deducciones  Neto        
+123456          JUAN PABLO                Analista Pro... Q4000.00    Q393.20     Q3606.80   
+
+Totales: Bruto Q4000.00  | Deducciones Q393.20  | Neto Q3606.80
